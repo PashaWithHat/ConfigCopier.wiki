@@ -1,13 +1,16 @@
-Welcome to the ConfigCopier wiki! This will show you step-by-step how you can access the config settings from a different Content Patcher mod within your own mod. 
+Welcome to the ConfigCopier wiki! This will show you step-by-step how you can access the config settings from a different Content Patcher mod and use them within your own mod. 
+
+## Why is this needed?
+Content Patcher tokens can do a lot of things, but one thing they _can't_ do is be used across different mods. But sometimes, you really want a user's choice in Mod A to affect what happens in Mod B! And sure, you could just tell them that they need to select this setting if they picked that other one, but that's introducing a lot of room for error. Ideally, we would just pull the config from Mod A and use it in Mod B, but that can't be done in Content Patcher. However, it CAN be done in C#! We can make a SMAPI mod with C# to pull the config settings from Mod A and turn them into custom tokens that we can use in Mod B.
 
 ## Getting Started
 ### What You Need
 * An [integrated development environment](https://stardewvalleywiki.com/Modding:IDE_reference) (IDE), aka an app where you can build your SMAPI mod
 * Your own Content Patcher mod where you want to use the config settings
 * The target Content Patcher mod whose configs you want to use
-* If the target mod isn't your own work, permission from the author to use it in your mod
+* **If the target mod isn't your own work, permission from the author to use it in your mod. DO NOT SKIP THIS STEP.**
 
-You also need SMAPI and Stardew Valley.
+You also need SMAPI and Stardew Valley. 
 
 ### Step 0: Piles of Files
 First you need to set things up. Follow the Stardew Valley Wiki instructions on [getting started](https://stardewvalleywiki.com/Modding:Modder_Guide/Get_Started) and [setting up a SMAPI mod project](https://stardewvalleywiki.com/Modding:IDE_reference#create-project). 
